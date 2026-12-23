@@ -1251,6 +1251,7 @@
     const nav=document.getElementById('tabs');nav.replaceChildren(...tabs.map(([id,n])=>h('button',{type:'button','aria-current':id===page?'page':null,onclick:()=>changePage(id)},n)));
     document.getElementById('mast-meta').replaceChildren(h('span',{class:'badge'},'Renderer '+version),h('span',{},'Данные '+snap.version));
     const head=h('div',{class:'page-head page-heading'},h('div',{},h('h1',{},pageTitles[page]),h('p',{class:'muted'},help[page])));
+    head.append(details('Справка', h('a', {href:'https://kazalexwallet.github.io/bot-calculator/media/bot-calculator-demo.gif', target:'_blank', rel:'noopener noreferrer'}, 'Посмотреть пример')));
     let content;try{content=['weapon','bot'].includes(page)?editor(page):page==='builds'?fullPage():page==='radar'?radarView():dataView();}
     catch(e){content=banner('Не удалось показать раздел. '+e.message);}
     app.replaceChildren(head,...(message?[banner(message)]:[]),content);

@@ -3,6 +3,8 @@
 (() => {
   'use strict';
   const strings = {
+    "Справка": "Help",
+    "Посмотреть пример": "View example",
     "На диаграмме для обычного оружия показана паспортная дальность, для Dragon — дальность выбранной доли мощности.": "The chart shows the rated range of conventional weapons and the distance at which Dragon reaches the selected fraction of its power.",
     "Проверяет сборки из Calculator Weapons, Calculator BOT и Calculator Dragon по сохранённым входам и значениям.": "Checks builds from Calculator Weapons, Calculator BOT and Calculator Dragon using the saved inputs and results.",
     "Последняя проверка": "Last checked",
