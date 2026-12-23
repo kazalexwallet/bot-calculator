@@ -1,0 +1,359 @@
+{
+  "source": {
+    "book": "Bot Stats",
+    "id": "1_uIPYSacwl0O2UdALovPDrOxRNigtLFepEkfUaG0DyE",
+    "ordinaryWeaponCodes": "recomm.!B1:F2",
+    "weapons": "database_weapon!B7:B42",
+    "chassis": "titan_sim; database_titan_armor wip",
+    "sprintCodes": "biped_sheet!B1:E2",
+    "fallback": "Calculator Module_Catalog and renderer display abbreviations where Bot Stats supplies no code (including Dragon P/C/T)."
+  },
+  "entities": {
+    "GC2": {
+      "en": "Hammer",
+      "ru": "Молот"
+    },
+    "GC3": {
+      "en": "Cyclone",
+      "ru": "Циклон"
+    },
+    "GC1": {
+      "en": "Mangler",
+      "ru": "Мясоруб."
+    },
+    "GC1-2": {
+      "en": "Tormentor",
+      "ru": "Мучитель"
+    },
+    "GH1": {
+      "en": "Stings",
+      "ru": "Жало"
+    },
+    "GCS3": {
+      "en": "Inquisitor",
+      "ru": "Инквиз."
+    },
+    "GR2": {
+      "en": "Sarisa",
+      "ru": "Сариса"
+    },
+    "GHS2": {
+      "en": "Javelin",
+      "ru": "Пилум"
+    },
+    "GAS1": {
+      "en": "Beacon",
+      "ru": "Маяк"
+    },
+    "GCS2": {
+      "en": "Onager",
+      "ru": "Онагр"
+    },
+    "GR1": {
+      "en": "Vulcan",
+      "ru": "Вулкан"
+    },
+    "GEMPS1": {
+      "en": "Fulgur",
+      "ru": "Fulgur"
+    },
+    "DRAGON": {
+      "en": "Dragon",
+      "ru": "Дракон"
+    },
+    "R2M3": {
+      "en": "MAO",
+      "ru": "МАО"
+    },
+    "R4L1": {
+      "en": "Mite",
+      "ru": "Клещ"
+    },
+    "R6M4": {
+      "en": "Nelly",
+      "ru": "Нелли"
+    },
+    "R2M1": {
+      "en": "Ravager",
+      "ru": "Опус."
+    },
+    "R2L1": {
+      "en": "Little Shon",
+      "ru": "Шон"
+    },
+    "R2H1": {
+      "en": "Tirpitz",
+      "ru": "Тирпиц"
+    },
+    "R2M2": {
+      "en": "Cormorant",
+      "ru": "Баклан"
+    },
+    "R2L2": {
+      "en": "Bully",
+      "ru": "Задира"
+    },
+    "R2H2": {
+      "en": "Atlas",
+      "ru": "Атлас"
+    },
+    "R4H3": {
+      "en": "Kronos",
+      "ru": "Кронос"
+    },
+    "AmmoCapacity": {
+      "en": "Magazine",
+      "ru": "Обоима",
+      "code": "M",
+      "ruCode": "О"
+    },
+    "Damage": {
+      "en": "Reinforced Ammo",
+      "ru": "Усил. б/п",
+      "code": "R",
+      "ruCode": "У"
+    },
+    "Durability": {
+      "en": "Weapon Armor",
+      "ru": "Защита",
+      "code": "W",
+      "ruCode": "З"
+    },
+    "ReloadDuration": {
+      "en": "Feeding gears",
+      "ru": "Мех. подачи",
+      "code": "F",
+      "ruCode": "П"
+    },
+    "RateOfFire": {
+      "en": "Automation",
+      "ru": "Автоматика",
+      "code": "A",
+      "ruCode": "А"
+    },
+    "Armor_Heavy": {
+      "en": "Heavy Armor",
+      "ru": "тяж.",
+      "code": "H",
+      "ruCode": "тяж."
+    },
+    "Armor_Light": {
+      "en": "Light Armor",
+      "ru": "лёгк.",
+      "code": "L",
+      "ruCode": "легк."
+    },
+    "Armor_Medium": {
+      "en": "Medium Armor",
+      "ru": "сред.",
+      "code": "M",
+      "ruCode": "ср."
+    },
+    "Armor_PDR_Heavy": {
+      "en": "Heavy AP",
+      "ru": "тяж. БОПС",
+      "code": "H AP",
+      "ruCode": "тяж.БОПС"
+    },
+    "Armor_PDR_Light": {
+      "en": "Light AP",
+      "ru": "лёгк. БОПС",
+      "code": "L AP",
+      "ruCode": "легк.БОПС"
+    },
+    "Armor_PDR_Medium": {
+      "en": "Medium AP",
+      "ru": "сред. БОПС",
+      "code": "M AP",
+      "ruCode": "ср.БОПС"
+    },
+    "Armor_RDR_Heavy": {
+      "en": "Heavy HE",
+      "ru": "тяж. БКС",
+      "code": "H HE",
+      "ruCode": "тяж.БКС"
+    },
+    "Armor_RDR_Light": {
+      "en": "Light HE",
+      "ru": "лёгк. БКС",
+      "code": "L HE",
+      "ruCode": "легк.БКС"
+    },
+    "Armor_RDR_Medium": {
+      "en": "Medium HE",
+      "ru": "сред. БКС",
+      "code": "M HE",
+      "ruCode": "ср.БКС"
+    },
+    "Armor_Core": {
+      "en": "System Hardening",
+      "ru": "Защ. реакт.",
+      "code": "SH",
+      "ruCode": "защ.ядра"
+    },
+    "EMPResist": {
+      "en": "EM Circuit",
+      "ru": "ЭМ контур",
+      "code": "EM",
+      "ruCode": "ЭМ"
+    },
+    "Radar": {
+      "en": "Radar",
+      "ru": "РЛС",
+      "code": "Radar",
+      "ruCode": "РЛС"
+    },
+    "Stealth": {
+      "en": "Stealth Tech",
+      "ru": "Стелс техн.",
+      "code": "ST",
+      "ruCode": "стелс"
+    },
+    "Armor_Legs": {
+      "en": "Leg Armor",
+      "ru": "Защ. ног",
+      "code": "LA",
+      "ruCode": "защ.ног"
+    },
+    "Speed": {
+      "en": "Accelerator",
+      "ru": "Ускортель",
+      "code": "A",
+      "ruCode": "уск.хода"
+    },
+    "JumpCoolDown": {
+      "en": "Capacitor",
+      "ru": "Прыж. конд.",
+      "code": "C",
+      "ruCode": "конд.прыж."
+    },
+    "JumpForce": {
+      "en": "Jump Amplifier",
+      "ru": "Прыж. усил.",
+      "code": "JA",
+      "ruCode": "усил.прыж."
+    },
+    "SprintSpeed": {
+      "en": "Sprint Accelerator",
+      "ru": "Спр. ускор.",
+      "code": "SA",
+      "ruCode": "уск.спр."
+    },
+    "SprintDuration": {
+      "en": "Sprint Extender",
+      "ru": "Марафон.",
+      "code": "SE",
+      "ruCode": "марафон"
+    },
+    "SprintCoolDown": {
+      "en": "Sprint Capacitor",
+      "ru": "Спр. конд.",
+      "code": "C",
+      "ruCode": "конд.спр."
+    },
+    "Armor_FlyEngine": {
+      "en": "Thruster Armor",
+      "ru": "Защ. двиг.",
+      "code": "TA",
+      "ruCode": "защ.двиг."
+    },
+    "FlyAcceleration": {
+      "en": "Afterburner",
+      "ru": "Форс. кам.",
+      "code": "AB",
+      "ruCode": "форс.кам."
+    },
+    "FlySpeed": {
+      "en": "Thruster Forsage",
+      "ru": "Форс. двиг.",
+      "code": "TF",
+      "ruCode": "форс.двиг."
+    },
+    "LaserPower": {
+      "en": "Laser Pump System",
+      "ru": "Система накачки лазера",
+      "code": "P",
+      "ruCode": "Н"
+    },
+    "LaserCooling": {
+      "en": "Cooling System",
+      "ru": "Система охлаждения",
+      "code": "C",
+      "ruCode": "О"
+    },
+    "ThermalComponents": {
+      "en": "Heat-resistant Components",
+      "ru": "Термостойкие компоненты",
+      "code": "T",
+      "ruCode": "Т"
+    },
+    "FlightCooldown": {
+      "en": "Starter",
+      "ru": "Стартер",
+      "code": "Starter",
+      "ruCode": "стартер"
+    },
+    "ANCILE": {
+      "en": "Ancile",
+      "ru": "Ancile"
+    }
+  },
+  "presets": {
+    "u-ru-bully": {
+      "ru": "Задира без щита · спринт и ЭМ",
+      "en": "Bully without shield · sprint and EM"
+    },
+    "u-ru-shon-jump": {
+      "ru": "Шон · 2 усилителя прыжка",
+      "en": "Little Shon · 2 Jump Amplifiers"
+    },
+    "u-ru-mite": {
+      "ru": "Клещ · 5 ускорителей хода",
+      "en": "Mite · 5 Accelerators"
+    },
+    "u-ru-nelly": {
+      "ru": "Нелли · 4 прыжковых конденсатора",
+      "en": "Nelly · 4 Capacitors"
+    },
+    "u-ru-tirpitz": {
+      "ru": "Тирпиц · броня БОПС и РЛС",
+      "en": "Tirpitz · AP armor and radar"
+    },
+    "u-ru-shon-speed": {
+      "ru": "Шон · 5 ускорителей хода",
+      "en": "Little Shon · 5 Accelerators"
+    },
+    "u-ru-mangler-uuao": {
+      "ru": "Мясорубка · УУАО",
+      "en": "Mangler · RRAM"
+    },
+    "u-ru-tormentor-uuao": {
+      "ru": "Мучитель · УУАО",
+      "en": "Tormentor · RRAM"
+    },
+    "u-ru-tormentor-aaoo": {
+      "ru": "Мучитель · ААОО",
+      "en": "Tormentor · AAMM"
+    },
+    "u-ru-inquisitor-zouu": {
+      "ru": "Инквизитор · ЗОУУ",
+      "en": "Inquisitor · WMRR"
+    },
+    "u-ru-hammer-uuao": {
+      "ru": "Молот · УУАО",
+      "en": "Hammer · RRAM"
+    },
+    "full-ru-mite": {
+      "ru": "Клещ · 2× Мясорубка УУАО",
+      "en": "Mite · 2× Mangler RRAM"
+    },
+    "full-ru-nelly": {
+      "ru": "Нелли · 2× Мучитель УУАО + 2× ААОО",
+      "en": "Nelly · 2× Tormentor RRAM + 2× AAMM"
+    },
+    "full-ru-tirpitz": {
+      "ru": "Тирпиц · Инквизитор ЗОУУ + 2× Молот УУАО",
+      "en": "Tirpitz · Inquisitor WMRR + 2× Hammer RRAM"
+    }
+  }
+}

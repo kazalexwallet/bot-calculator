@@ -1,0 +1,8 @@
+/build/
+/dist/
+/site/
+__pycache__/
+*.pyc
+.env
+.env.*
+.clasprc.json

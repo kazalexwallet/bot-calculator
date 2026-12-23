@@ -1,0 +1,33 @@
+'use strict';
+const assert=require('node:assert/strict');
+global.BOT_SCHEMA=require('../data/schema.json');
+global.BOT_MOUNTS=require('../data/mounts.json');
+global.BOT_GAME_LOCALE=require('../data/locale-game.json');
+global.BOT_LOCALE_MAIN=global.BOT_LOCALE_FULL={strings:{},patterns:[]};
+global.document={documentElement:{}};
+require('../work/i18n.js');
+require('../work/engine.js');
+require('../work/full-engine.js');
+require('../work/build-names.js');
+const {name,signature}=BOT_BUILD_NAMES;
+const eng=BOT.create(require('../data/snapshot.json'));
+const weapon={weapon:'GC1',mods:['Damage','Damage','RateOfFire','AmmoCapacity']};
+assert.equal(name(eng,'weapon',weapon),'Мясорубка · УУАО');
+assert.equal(name(eng,'weapon',{...weapon,mods:['Damage','','AmmoCapacity','']}),'Мясорубка · У—О');
+assert.equal(signature('weapon',weapon),signature('weapon',{...weapon,scenario:{cover:0},name:'Произвольное имя'}));
+assert.equal(signature('weapon',{weapon:'GC2',mods:[]}),signature('weapon',{weapon:'GC2',mods:['','','']}));
+const fixtures=require('../data/loadouts.json');
+const parts=Object.fromEntries(fixtures.components.map(c=>[c.id,c.build]));
+const fullFixture=fixtures.bots.find(b=>b.chassis==='u-ru-nelly');
+const build={chassis:structuredClone(parts[fullFixture.chassis]),laserMods:[],weapons:Object.fromEntries(Object.entries(fullFixture.weapons).map(([m,k])=>[m,parts[k]]))};
+const clone=structuredClone(build);
+clone.chassis.botMods.core[1]='EMPResist';
+assert.notEqual(signature('full',clone),signature('full',build));
+for(const lang of ['ru','en']){
+  BOT_I18N.setLang(lang);
+  const a=name(eng,'full',build),b=name(eng,'full',clone);
+  assert(a.length<=90&&b.length<=90);
+  assert.notEqual(a,b);
+}
+assert.equal(name(eng,'weapon',weapon),'Mangler · RRAM');
+console.log('Имена сборок: реальные коды RU/EN, пропуск слота, независимость от сценария, различимость и лимит 90.');
