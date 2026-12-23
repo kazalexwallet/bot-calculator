@@ -1,8 +1,8 @@
 # B.O.T. Calculator
 
-[Открыть калькулятор](https://kazalexwallet.github.io/bot-calculator/) · [Открыть Google Sheets](https://docs.google.com/spreadsheets/d/1DxIYPOBDSOAElB5KUzl3JDLr8i4fnyS-CpiwPEehYJ8/edit) · [Скачать HTML для офлайн-работы](https://github.com/kazalexwallet/bot-calculator/releases/latest/download/BOT-Renderer.html)
+[Открыть калькулятор](https://macross-bot.github.io/bot-calculator/) · [Открыть Google Sheets](https://docs.google.com/spreadsheets/d/1DxIYPOBDSOAElB5KUzl3JDLr8i4fnyS-CpiwPEehYJ8/edit) · [Скачать HTML для офлайн-работы](https://github.com/kazalexwallet/bot-calculator/releases/latest/download/BOT-Renderer.html)
 
-[![Прыжок робота и подбор модулей Мясорубки — открыть калькулятор](docs/bot-calculator-demo.gif)](https://kazalexwallet.github.io/bot-calculator/)
+[![Прыжок робота и подбор модулей Мясорубки — открыть калькулятор](docs/bot-calculator-demo.gif)](https://macross-bot.github.io/bot-calculator/)
 
 **Renderer 1.6.1 · Calculator 2.4.2 (laser_fix).** Подберите модули для оружия и корпуса, соберите бота и сравните варианты при одинаковой дальности, защите цели и времени стрельбы. На Атласе можно оценить нагрев от Dragon и прибавку к урону среднего оружия.
 
@@ -11,6 +11,8 @@
 Откройте сайт или скачанный HTML в браузере. Внутри файла уже есть справочники, миниатюры, переводы и стартовые сборки. Первые расчёты работают без подключения к Google. Кнопка «Обновить данные» перечитывает справочники из публичной таблицы через Google Sheets API.
 
 Свои сборки браузер сохраняет в локальном хранилище. Чтобы перенести гараж со старого HTML на сайт, откройте старый Renderer и экспортируйте сборки в свою Google-таблицу. Затем на сайте выберите ту же таблицу и вкладку и нажмите «Импорт». Для записи в свою книгу нужен доступ Google на редактирование. Публичный Calculator доступен игрокам для чтения.
+
+Если вы сохраняли сборки на [прежнем сайте](https://kazalexwallet.github.io/bot-calculator/), откройте его в том же браузере и экспортируйте гараж в свою Google-таблицу. На новом сайте укажите ту же таблицу и вкладку в разделе «Данные» и нажмите «Импорт».
 
 ## Сверка с таблицей
 
@@ -37,6 +39,8 @@ python3 tests/export_csv.py
 ```
 
 Готовый файл появится в `build/1.6.1.html`. Исходные данные и команды обновления приведены в [инструкции](docs/Обновление.md).
+
+Сайт публикуется из [репозитория организации macross-bot](https://github.com/macross-bot/bot-calculator). Чтобы опубликовать обновление из основного репозитория, синхронизируйте ветку `main` через **Sync fork**, затем запустите **Actions → Build, release and publish → Run workflow** в репозитории организации.
 
 ## Выпуски
 
