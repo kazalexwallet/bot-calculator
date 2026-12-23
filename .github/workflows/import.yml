@@ -18,7 +18,7 @@ jobs:
           set -eu
           echo '7bfacb6136ef67c4913f6aeab50c71176a618b5c4f7a2b44ba106518c898a22e  bot-calculator.bundle' | sha256sum -c
           git bundle verify bot-calculator.bundle
-          git fetch ./bot-calculator.bundle refs/tags/v1.6.0:refs/import/v160 refs/tags/v1.6.1:refs/import/v161
+          git fetch --no-tags ./bot-calculator.bundle refs/tags/v1.6.0:refs/import/v160 refs/tags/v1.6.1:refs/import/v161
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git merge --allow-unrelated-histories --no-commit --no-ff -s ours refs/import/v160
