@@ -2,6 +2,8 @@
 
 [Открыть калькулятор](https://kazalexwallet.github.io/bot-calculator/) · [Открыть Google Sheets](https://docs.google.com/spreadsheets/d/1DxIYPOBDSOAElB5KUzl3JDLr8i4fnyS-CpiwPEehYJ8/edit) · [Скачать HTML для офлайн-работы](https://github.com/kazalexwallet/bot-calculator/releases/latest/download/BOT-Renderer.html)
 
+[![Прыжок робота и подбор модулей Мясорубки — открыть калькулятор](docs/bot-calculator-demo.gif)](https://kazalexwallet.github.io/bot-calculator/)
+
 **Renderer 1.6.1 · Calculator 2.4.2 (laser_fix).** Подберите модули для оружия и корпуса, соберите бота и сравните варианты при одинаковой дальности, защите цели и времени стрельбы. На Атласе можно оценить нагрев от Dragon и прибавку к урону среднего оружия.
 
 ## Первый запуск и личный гараж
