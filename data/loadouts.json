@@ -1,0 +1,299 @@
+{
+  "source": {
+    "spreadsheetId": "1Ei1klrSvb43rXY2BU-zlxwfOxWtSxZDuQgZThboP-ic",
+    "sheet": "сборки",
+    "gid": 1177426417
+  },
+  "components": [
+    {
+      "id": "u-ru-bully",
+      "name": "Задира без щита · спринт и ЭМ",
+      "source": "A1:B18",
+      "build": {
+        "type": "bot",
+        "bot": "R2L2",
+        "botMods": {
+          "tower": [
+            "Armor_PDR_Light",
+            "Armor_Heavy",
+            "Armor_Heavy"
+          ],
+          "legs": [
+            "SprintSpeed",
+            "SprintSpeed",
+            "Speed",
+            "Speed",
+            "SprintDuration"
+          ],
+          "core": [
+            "EMPResist",
+            "EMPResist",
+            "EMPResist",
+            "EMPResist",
+            "EMPResist"
+          ]
+        }
+      }
+    },
+    {
+      "id": "u-ru-shon-jump",
+      "name": "Шон · 2 усилителя прыжка",
+      "source": "C1:D18",
+      "build": {
+        "type": "bot",
+        "bot": "R2L1",
+        "botMods": {
+          "tower": [
+            "Armor_PDR_Light",
+            "Armor_Heavy",
+            "Armor_PDR_Light"
+          ],
+          "legs": [
+            "Speed",
+            "Speed",
+            "Speed",
+            "JumpForce",
+            "JumpForce"
+          ],
+          "core": [
+            "EMPResist",
+            "EMPResist",
+            "EMPResist",
+            "EMPResist",
+            "EMPResist"
+          ]
+        }
+      }
+    },
+    {
+      "id": "u-ru-mite",
+      "name": "Клещ · 5 ускорителей хода",
+      "source": "E1:F18",
+      "build": {
+        "type": "bot",
+        "bot": "R4L1",
+        "botMods": {
+          "tower": [
+            "Armor_PDR_Light",
+            "Armor_PDR_Heavy",
+            "Armor_PDR_Medium"
+          ],
+          "legs": [
+            "Speed",
+            "Speed",
+            "Speed",
+            "Speed",
+            "Speed"
+          ],
+          "core": [
+            "Armor_Core",
+            "Armor_Core",
+            "Armor_Core",
+            "Armor_Core",
+            "Armor_Core"
+          ]
+        }
+      }
+    },
+    {
+      "id": "u-ru-nelly",
+      "name": "Нелли · 4 прыжковых конденсатора",
+      "source": "G1:H18",
+      "build": {
+        "type": "bot",
+        "bot": "R6M4",
+        "botMods": {
+          "tower": [
+            "Armor_PDR_Heavy",
+            "Armor_PDR_Heavy",
+            "Armor_PDR_Heavy",
+            "Armor_RDR_Heavy",
+            "Armor_RDR_Heavy"
+          ],
+          "legs": [
+            "JumpCoolDown",
+            "JumpCoolDown",
+            "JumpCoolDown",
+            "JumpCoolDown"
+          ],
+          "core": [
+            "Radar",
+            "Armor_Core",
+            "Armor_Core",
+            "Armor_Core"
+          ]
+        }
+      }
+    },
+    {
+      "id": "u-ru-tirpitz",
+      "name": "Тирпиц · броня БОПС и РЛС",
+      "source": "I1:J18",
+      "build": {
+        "type": "bot",
+        "bot": "R2H1",
+        "botMods": {
+          "tower": [
+            "Armor_PDR_Heavy",
+            "Armor_PDR_Heavy",
+            "Armor_PDR_Light",
+            "Armor_PDR_Light",
+            "Armor_RDR_Heavy"
+          ],
+          "legs": [
+            "Speed",
+            "Speed",
+            "Speed",
+            "Speed",
+            "Speed"
+          ],
+          "core": [
+            "Radar",
+            "Armor_Core",
+            "Armor_Core"
+          ]
+        }
+      }
+    },
+    {
+      "id": "u-ru-shon-speed",
+      "name": "Шон · 5 ускорителей хода",
+      "source": "K1:L18",
+      "build": {
+        "type": "bot",
+        "bot": "R2L1",
+        "botMods": {
+          "tower": [
+            "Armor_PDR_Medium",
+            "Armor_PDR_Light",
+            "Armor_PDR_Light"
+          ],
+          "legs": [
+            "Speed",
+            "Speed",
+            "Speed",
+            "Speed",
+            "Speed"
+          ],
+          "core": [
+            "EMPResist",
+            "EMPResist",
+            "EMPResist",
+            "EMPResist",
+            "EMPResist"
+          ]
+        }
+      }
+    },
+    {
+      "id": "u-ru-mangler-uuao",
+      "name": "Мясорубка · УУАО",
+      "source": "F19",
+      "build": {
+        "type": "weapon",
+        "weapon": "GC1",
+        "mods": [
+          "Damage",
+          "Damage",
+          "RateOfFire",
+          "AmmoCapacity"
+        ]
+      }
+    },
+    {
+      "id": "u-ru-tormentor-uuao",
+      "name": "Мучитель · УУАО",
+      "source": "H19",
+      "build": {
+        "type": "weapon",
+        "weapon": "GC1-2",
+        "mods": [
+          "Damage",
+          "Damage",
+          "RateOfFire",
+          "AmmoCapacity"
+        ]
+      }
+    },
+    {
+      "id": "u-ru-tormentor-aaoo",
+      "name": "Мучитель · ААОО",
+      "source": "H20",
+      "build": {
+        "type": "weapon",
+        "weapon": "GC1-2",
+        "mods": [
+          "RateOfFire",
+          "RateOfFire",
+          "AmmoCapacity",
+          "AmmoCapacity"
+        ]
+      }
+    },
+    {
+      "id": "u-ru-inquisitor-zouu",
+      "name": "Инквизитор · ЗОУУ",
+      "source": "J19",
+      "build": {
+        "type": "weapon",
+        "weapon": "GCS3",
+        "mods": [
+          "Durability",
+          "AmmoCapacity",
+          "Damage",
+          "Damage"
+        ]
+      }
+    },
+    {
+      "id": "u-ru-hammer-uuao",
+      "name": "Молот · УУАО",
+      "source": "J20",
+      "build": {
+        "type": "weapon",
+        "weapon": "GC2",
+        "mods": [
+          "Damage",
+          "Damage",
+          "RateOfFire",
+          "AmmoCapacity"
+        ]
+      }
+    }
+  ],
+  "bots": [
+    {
+      "id": "full-ru-mite",
+      "name": "Клещ · 2× Мясорубка УУАО",
+      "source": "E1:F19",
+      "chassis": "u-ru-mite",
+      "weapons": {
+        "left": "u-ru-mangler-uuao",
+        "right": "u-ru-mangler-uuao"
+      }
+    },
+    {
+      "id": "full-ru-nelly",
+      "name": "Нелли · 2× Мучитель УУАО + 2× ААОО",
+      "source": "G1:H20",
+      "chassis": "u-ru-nelly",
+      "weapons": {
+        "upperLeft": "u-ru-tormentor-uuao",
+        "upperRight": "u-ru-tormentor-uuao",
+        "lowerLeft": "u-ru-tormentor-aaoo",
+        "lowerRight": "u-ru-tormentor-aaoo"
+      }
+    },
+    {
+      "id": "full-ru-tirpitz",
+      "name": "Тирпиц · Инквизитор ЗОУУ + 2× Молот УУАО",
+      "source": "I1:J20",
+      "chassis": "u-ru-tirpitz",
+      "weapons": {
+        "left": "u-ru-hammer-uuao",
+        "right": "u-ru-hammer-uuao",
+        "top": "u-ru-inquisitor-zouu"
+      }
+    }
+  ]
+}

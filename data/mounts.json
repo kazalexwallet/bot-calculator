@@ -1,0 +1,19 @@
+{
+  "labels": {
+    "left": "Левое", "right": "Правое", "top": "Верх", "back": "Спина",
+    "upperLeft": "Верхнее левое", "upperRight": "Верхнее правое",
+    "lowerLeft": "Нижнее левое", "lowerRight": "Нижнее правое"
+  },
+  "chassis": {
+    "R2M1": {"left":"light","right":"light","top":"medium","back":"medium special"},
+    "R2M3": {"left":"medium","right":"medium","top":"medium","back":"medium special"},
+    "R4L1": {"left":"light","right":"light","back":"light special"},
+    "R6M4": {"upperLeft":"light","upperRight":"light","lowerLeft":"light","lowerRight":"light","back":"medium special"},
+    "R2L1": {"left":"light","right":"light","back":"light special"},
+    "R2H1": {"left":"medium","right":"medium","top":"heavy"},
+    "R2M2": {"upperLeft":"medium","upperRight":"medium","lowerLeft":"light","lowerRight":"light","back":"medium special"},
+    "R2L2": {"left":"light","top":"medium","back":"light special"},
+    "R2H2": {"left":"medium","right":"medium","top":{"category":"heavy special","locked":"DRAGON"},"back":"medium special"},
+    "R4H3": {"top":"heavy","left":"light","right":"light","back":"medium special"}
+  }
+}
