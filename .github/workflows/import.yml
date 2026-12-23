@@ -1,0 +1,41 @@
+name: Import verified Renderer sources
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import.yml']
+permissions:
+  contents: write
+  actions: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Restore source files and version tags
+        run: |
+          set -eu
+          echo '7bfacb6136ef67c4913f6aeab50c71176a618b5c4f7a2b44ba106518c898a22e  bot-calculator.bundle' | sha256sum -c
+          git bundle verify bot-calculator.bundle
+          git fetch ./bot-calculator.bundle refs/tags/v1.6.0:refs/import/v160 refs/tags/v1.6.1:refs/import/v161
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git merge --allow-unrelated-histories --no-commit --no-ff -s ours refs/import/v160
+          git restore --source=refs/import/v161 --staged --worktree -- . ':(exclude).github'
+          git commit -m 'Import Renderer 1.6.1, public Calculator and release documentation'
+          git tag v1.6.0 refs/import/v160
+          git tag v1.6.1 HEAD
+          git push --atomic origin HEAD:main refs/tags/v1.6.0 refs/tags/v1.6.1
+      - name: Publish original 1.6.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git worktree add --detach "$RUNNER_TEMP/renderer160" v1.6.0
+          python3 "$RUNNER_TEMP/renderer160/tools/build.py" --version 1.6.0 --out "$RUNNER_TEMP/archive"
+          cp "$RUNNER_TEMP/archive/1.6.0.html" BOT-Renderer-1.6.0.html
+          echo 'de7e32aaa9e856d71cd35c8f402a6b8a8448dcfe0147c5c1abb6ab647fc22bf8  BOT-Renderer-1.6.0.html' > SHA256SUMS
+          sha256sum -c SHA256SUMS
+          gh release create v1.6.0 --verify-tag --title 'B.O.T. Renderer 1.6.0' --notes 'Архивный HTML из Public_bot. SHA-256 совпадает с оригиналом на Google Диске.' --latest=false BOT-Renderer-1.6.0.html SHA256SUMS
+          gh workflow run release.yml --ref v1.6.1
